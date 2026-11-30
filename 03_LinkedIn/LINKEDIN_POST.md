@@ -2,7 +2,7 @@
 
 ## Attachment
 
-Use the updated 12-slide PDF: `Hospital_Financial_Intelligence_Research_Showcase_Final.pdf`. Do not attach the superseded 24-slide PDF. The revised PDF is provided separately and is not yet in this repository.
+Attach the updated 12-slide PDF from `01_Deliverables/Hospital_Financial_Intelligence_Research_Showcase_Final.pdf`. The superseded 24-slide presentation has been removed from the current public repository.
 
 ## Post copy
 
@@ -49,7 +49,7 @@ I documented 15 formal quality checks: 11 closed and 4 open. The unresolved area
 
 ## Publishing checklist
 
-1. Download and attach the revised 12-slide PDF, not the superseded 24-slide deck.
+1. Open `01_Deliverables/Hospital_Financial_Intelligence_Research_Showcase_Final.pdf` and attach that 12-slide PDF.
 2. Start one LinkedIn post on the personal profile.
 3. Paste the post copy above.
 4. Add the revised PDF as the document attachment.
