@@ -13,7 +13,7 @@ I developed this project to study how hospital operators grow, fund capacity, ge
 | Integrated financial and credit model | [Excel workbook](01_Deliverables/Hospital_Financial_Intelligence_Financial_Model.xlsx) |
 | Healthcare value-chain and small-cap screen | [Excel workbook](01_Deliverables/Healthcare_Value_Chain_and_Smallcap_Screen.xlsx) |
 | Detailed research report | [PDF](01_Deliverables/Hospital_Financial_Intelligence_Research_Report.pdf) · [Editable Word](01_Deliverables/Hospital_Financial_Intelligence_Research_Report_Editable.docx) |
-| Presentation | **Updated 12-slide showcase pending upload.** The superseded 24-slide PDF and PowerPoint were removed after layout issues were identified. |
+| Presentation | [12-slide showcase (PDF)](01_Deliverables/Hospital_Financial_Intelligence_Research_Showcase_Final.pdf) · [Editable PowerPoint](01_Deliverables/Hospital_Financial_Intelligence_Research_Showcase_Final.pptx) |
 | Source and data scope | [Research source note](02_Research_Governance/SOURCE_AND_DATA_SCOPE.md) |
 | Quality-control status | [QC status](02_Research_Governance/QUALITY_CONTROL_STATUS.md) |
 | Release checklist | [Release checklist](02_Research_Governance/PUBLIC_RELEASE_CHECKLIST.md) |
