@@ -13,7 +13,7 @@ I developed this project to study how hospital operators grow, fund capacity, ge
 | Integrated financial and credit model | [Excel workbook](01_Deliverables/Hospital_Financial_Intelligence_Financial_Model.xlsx) |
 | Healthcare value-chain and small-cap screen | [Excel workbook](01_Deliverables/Healthcare_Value_Chain_and_Smallcap_Screen.xlsx) |
 | Detailed research report | [PDF](01_Deliverables/Hospital_Financial_Intelligence_Research_Report.pdf) · [Editable Word](01_Deliverables/Hospital_Financial_Intelligence_Research_Report_Editable.docx) |
-| Full research presentation | [24-slide PDF](01_Deliverables/Hospital_Financial_Intelligence_Research_Presentation_24_Slides.pdf) · [PowerPoint](01_Deliverables/Hospital_Financial_Intelligence_Research_Presentation_24_Slides.pptx) |
+| Presentation | **Updated 12-slide showcase pending upload.** The superseded 24-slide PDF and PowerPoint were removed after layout issues were identified. |
 | Source and data scope | [Research source note](02_Research_Governance/SOURCE_AND_DATA_SCOPE.md) |
 | Quality-control status | [QC status](02_Research_Governance/QUALITY_CONTROL_STATUS.md) |
 | Release checklist | [Release checklist](02_Research_Governance/PUBLIC_RELEASE_CHECKLIST.md) |
@@ -30,7 +30,7 @@ I developed this project to study how hospital operators grow, fund capacity, ge
 | Valuation | Five-year and ten-year FCFF DCF scenarios with 5×5 WACC / terminal-growth sensitivity |
 | Credit analysis | 12 cases: Base, Downside and Expansion for each of the four operators |
 | Adjacent healthcare screen | 15 worksheets covering selected healthcare value-chain and smaller listed companies |
-| Research outputs | Two Excel workbooks, editable/PDF report and editable/PDF 24-slide presentation |
+| Research outputs | Two Excel workbooks, editable/PDF report and a revised 12-slide presentation (upload pending) |
 
 The counts describe the 30-Nov-2026 public-edition snapshot. Company metrics use different reporting perimeters; the model retains issuer definitions rather than forcing a like-for-like ranking.
 
