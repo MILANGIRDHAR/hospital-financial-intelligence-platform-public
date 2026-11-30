@@ -1,0 +1,16 @@
+# Office temporary/lock files
+~$*.xlsx
+~$*.xls
+~$*.docx
+~$*.pptx
+.DS_Store
+Thumbs.db
+
+# Python local environments / caches (historical tooling not included)
+.venv/
+__pycache__/
+*.py[cod]
+
+# Editor / local artifacts
+.vscode/
+.idea/
