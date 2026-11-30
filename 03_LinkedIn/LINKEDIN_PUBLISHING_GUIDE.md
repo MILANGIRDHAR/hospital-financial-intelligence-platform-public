@@ -5,7 +5,7 @@ The user wants one complete project showcase, not a generic announcement or a se
 1. Confirm the GitHub repository is public and points to the corrected clean main history.
 2. Open LinkedIn personal profile → Home → Start a post.
 3. Paste the full post from `LINKEDIN_POST.md`.
-4. Use **Add a document** and select `Hospital_Financial_Intelligence_Research_Presentation_24_Slides.pdf`.
+4. Download and attach the revised 12-slide PDF named `Hospital_Financial_Intelligence_Research_Showcase_Final.pdf`. Do not use the superseded 24-slide PDF.
 5. Set document title to `Hospital Financial Intelligence & Credit Analytics Platform — Independent Research Project`.
 6. Add the GitHub repository URL once in the same post.
 7. Preview the PDF and publish the single post.
