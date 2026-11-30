@@ -2,7 +2,7 @@
 
 ## Attachment
 
-Attach `01_Deliverables/Hospital_Financial_Intelligence_Research_Presentation_24_Slides.pdf` (24 slides). Include the public GitHub URL once in the body after the repository is publicly accessible.
+Use the updated 12-slide PDF: `Hospital_Financial_Intelligence_Research_Showcase_Final.pdf`. Do not attach the superseded 24-slide PDF. The revised PDF is provided separately and is not yet in this repository.
 
 ## Post copy
 
@@ -34,14 +34,14 @@ The research covers four hospital operators: **Apollo Hospitals, Max Healthcare,
 - Integrated financial and credit model.
 - Healthcare value-chain and small-cap screening workbook.
 - Detailed equity research report.
-- 24-slide research presentation.
+- Revised 12-slide research showcase.
 - Source register and quality-control documentation.
 
 A key learning was that hospital growth cannot be assessed through revenue growth alone. Occupancy, ARPOB, utilisation of new beds, cash conversion, capital expenditure and leverage all need to be evaluated together.
 
 I documented 15 formal quality checks: 11 closed and 4 open. The unresolved areas are disclosed rather than hidden behind unsupported assumptions.
 
-**Full project, workbooks and research:** [PASTE PUBLIC GITHUB REPOSITORY URL]
+**Full project, workbooks and research:** https://github.com/MILANGIRDHAR/hospital-financial-intelligence-platform-public
 
 *Independent educational research. Not investment advice, a credit rating or a lending recommendation.*
 
@@ -49,9 +49,9 @@ I documented 15 formal quality checks: 11 closed and 4 open. The unresolved area
 
 ## Publishing checklist
 
-1. Ensure the repository is public and its main branch contains only the corrected edition.
+1. Download and attach the revised 12-slide PDF, not the superseded 24-slide deck.
 2. Start one LinkedIn post on the personal profile.
 3. Paste the post copy above.
-4. Add the 24-slide PDF as the document attachment.
-5. Add the public GitHub repository URL once in the post body.
-6. Preview the PDF title and first page, then publish. Do not create a separate teaser post.
+4. Add the revised PDF as the document attachment.
+5. Keep the public GitHub repository URL once in the post body.
+6. Preview the document title and first page, then publish. Do not create a separate teaser post.
